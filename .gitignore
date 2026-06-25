@@ -1,0 +1,55 @@
+# Java后端过滤
+HELP.md
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!src/main/resources/static/**
+!src/main/resources/templates/**
+*.log
+*.gz
+*.tmp
+.DS_Store
+.idea/
+*.iml
+*.class
+*.swp
+*.swo
+out/
+build/
+
+# 前端Vue/React过滤
+node_modules/
+dist/
+npm-debug.log
+yarn-error.log
+.pnp
+.pnp.js
+coverage/
+.env.local
+.env.development
+.env.production
+.env
+
+# IDE通用
+.vscode/
+.factorypath
+.springBeans
+.sts-cache
+
+# 【核心防泄露：本地带真实密码的配置文件】
+application-dev.yml
+application-local.yml
+application-test.yml
+config/*.yml
+application-dev.properties
+application-local.properties
+application-test.properties
+*.bak.yml
+*.bak.properties
+
+# Nginx 真实配置、证书密钥（新增）
+nginx.conf
+*.ssl.conf
+*.crt
+*.key
+*.pem
+ssl/
